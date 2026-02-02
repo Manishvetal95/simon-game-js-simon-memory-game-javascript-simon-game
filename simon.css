@@ -1,0 +1,98 @@
+/* Reset + base */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    text-align: center;
+    font-family: "Poppins", sans-serif;
+    background: #111;
+    color: #fff;
+    min-height: 100vh;
+}
+
+/* Heading */
+h2 {
+    margin-top: 1.5rem;
+    font-size: 2rem;
+    letter-spacing: 1px;
+}
+
+/* Button container */
+.btn-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    max-width: 500px;
+    margin: 2.5rem auto;
+}
+
+/* Game buttons */
+.btn {
+    height: 180px;
+    width: 180px;
+    border-radius: 20%;
+    border: 8px solid #000;
+    margin: 1rem;
+    cursor: pointer;
+    transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+/* Hover effect */
+.btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+}
+
+/* Active press */
+.btn:active {
+    transform: scale(0.95);
+}
+
+/* Colors */
+.yellow {
+    background-color: #f99b45;
+}
+
+.red {
+    background-color: #d95980;
+}
+
+.green {
+    background-color: #63aac0;
+}
+
+.purple {
+    background-color: #819ff9;
+}
+
+/* Game flash animation */
+.flash {
+    background-color: #fff !important;
+    box-shadow: 0 0 40px white;
+}
+
+/* User click flash */
+.userflash {
+    filter: brightness(1.5);
+}
+
+/* Game over effect */
+.game-over {
+    background-color: #b71c1c;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+    .btn {
+        height: 130px;
+        width: 130px;
+        margin: 0.8rem;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+}
